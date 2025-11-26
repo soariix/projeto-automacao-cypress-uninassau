@@ -1,0 +1,29 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+.cypress/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Editor files
+.vscode/
+.DS_Store
+.idea/
+
+# Logs
+logs/
+*.log
+
+# OS
+Thumbs.db
+
